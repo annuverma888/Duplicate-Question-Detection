@@ -1,0 +1,8 @@
+streamlit
+numpy
+pandas
+beautifulsoup4
+fuzzywuzzy
+python-Levenshtein
+nltk
+scikit-learn
